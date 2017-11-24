@@ -1,6 +1,6 @@
 # Welcome to the 2017_stm310_launchpad wiki!
 
-## Model number: STM32F107VCTx
+Model number: STM32F107VCTx
 
 ## Port Specification
 
