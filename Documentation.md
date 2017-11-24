@@ -3,6 +3,10 @@
 Model number = STM32F107VCTx  
 System Clock =    
 
+## Interrupt Priority(PreemptionPriority/SubPriority)
+- Bluetooth Interrupt
+    - USART2 : 0/0
+    - USART3 : 0/0
 ## Port Specification
 ### * Bluetooth Module - Used Model : FB755AC
 - Module - STM32(Board) Data transmission : USART3
