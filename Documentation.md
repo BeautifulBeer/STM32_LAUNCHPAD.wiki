@@ -11,20 +11,20 @@ System Clock =
 ### * Bluetooth Module - Used Model : FB755AC
 - Module - STM32(Board) Data transmission : USART3
     - Configuration
-        - BaudRate = 
-        - WordLength = 
-        - Stopbits = 
-        - Parity = 
+        - BaudRate = 9600
+        - WordLength = 8bit
+        - Stopbits = 1bit
+        - Parity = No
     - USART3 Port(used)
         - TX = PC10
         - RX = PC11
 
 - Module - Android(Smartphone) Data transmission : USART2
     - Configuration
-        - BaudRate = 
-        - WordLength = 
-        - Stopbits = 
-        - Parity = 
+        - BaudRate = 9600
+        - WordLength = 8bit
+        - Stopbits = 1bit
+        - Parity = No
     - USART2 Port(used)
         - TX = PA2
         - RX = PA3
