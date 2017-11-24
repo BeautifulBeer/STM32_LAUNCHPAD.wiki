@@ -5,5 +5,5 @@ Model number: STM32F107VCTx
 ## Port Specification
 
 ### * Bluetooth - Model : FB755AC
- --.Bluetooth - STM Data transmission : USART3
+1 Bluetooth - STM Data transmission : USART3
  
