@@ -4,8 +4,13 @@ Model number: STM32F107VCTx
 
 ## Port Specification
 
-### * Bluetooth - Used Model : FB755AC
-- Bluetooth - STM32 Data transmission : USART3
-- USART3 Port
+### * Bluetooth Module - Used Model : FB755AC
+- Bluetooth Module - STM32 Data transmission : USART3
+- USART3 Port(used)
     - TX = PC10
     - RX = PC11
+
+- Bluetooth Module - Android Data transmission : USART2
+- USART2 Port(used)
+    - TX = PA2
+    - RX = PA3
