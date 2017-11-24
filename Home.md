@@ -14,3 +14,7 @@ Model number: STM32F107VCTx
 - USART2 Port(used)
     - TX = PA2
     - RX = PA3
+
+### * TFT LCD Module
+### * MPR121 Module
+### * NeoPixel LED Module
